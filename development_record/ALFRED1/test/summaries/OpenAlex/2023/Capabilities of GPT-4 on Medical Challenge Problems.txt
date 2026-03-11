@@ -1,0 +1,10 @@
+Title: Capabilities of GPT-4 on Medical Challenge Problems
+Date: 2023-03-20
+Source: OpenAlex
+Authors: Harsha Nori, Nicholas King, Scott Mayer McKinney, Dean Carignan, Eric Horvitz
+URL: https://doi.org/10.48550/arxiv.2303.13375
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

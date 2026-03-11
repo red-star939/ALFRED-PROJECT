@@ -1,0 +1,10 @@
+Title: GPT-4
+Date: Encyclopedia
+Source: Wikipedia
+Authors: Wikipedia
+URL: https://en.wikipedia.org/?curid=72861474
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+GPT-4 is more capable than its predecessor GPT-3.5 and followed by its successor GPT-5. GPT-4V is a version of GPT-4 that can process images in addition to
+--------------------------------------------------

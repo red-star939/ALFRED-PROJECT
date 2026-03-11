@@ -1,0 +1,11 @@
+Title: NMIXX: Domain-Adapted NeuralEmbeddings for Cross-Lingual eXploration of
+  Finance
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2507.09601
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

@@ -1,0 +1,11 @@
+Title: RAG-MCP: Mitigating Prompt Bloat in LLM Tool Selection via
+  Retrieval-Augmented Generation
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2505.03275
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

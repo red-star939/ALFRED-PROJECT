@@ -1,0 +1,10 @@
+Title: EliasK93/BGE-M3-and-Gemma-2-for-retrieval-augmented-generation
+Date: 2024-09-09
+Source: GitHub
+Authors: EliasK93
+URL: https://github.com/EliasK93/BGE-M3-and-Gemma-2-for-retrieval-augmented-generation
+Code URL: https://github.com/EliasK93/BGE-M3-and-Gemma-2-for-retrieval-augmented-generation
+--------------------------------------------------
+Abstract / Description:
+Example application for using the BGE-M3 embedding model and Google's Gemma-2-9B-Instruct generation model in a LangChain-based RAG pipeline to answer Lord of the Rings trivia questions
+--------------------------------------------------

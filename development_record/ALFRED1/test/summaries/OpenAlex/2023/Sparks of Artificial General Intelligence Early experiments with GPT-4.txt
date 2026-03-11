@@ -1,0 +1,10 @@
+Title: Sparks of Artificial General Intelligence: Early experiments with GPT-4
+Date: 2023-03-22
+Source: OpenAlex
+Authors: Sébastien Bubeck, Varun Chandrasekaran, Ronen Eldan, Johannes Gehrke, Eric Horvitz
+URL: https://doi.org/10.48550/arxiv.2303.12712
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

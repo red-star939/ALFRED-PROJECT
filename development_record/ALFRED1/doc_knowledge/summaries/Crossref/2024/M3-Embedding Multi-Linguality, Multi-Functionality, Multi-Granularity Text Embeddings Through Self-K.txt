@@ -1,0 +1,10 @@
+Title: M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation
+Date: 2024
+Source: Crossref
+Authors: Jianlyu Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian
+URL: https://doi.org/10.18653/v1/2024.findings-acl.137
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Metadata.
+--------------------------------------------------

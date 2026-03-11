@@ -1,0 +1,10 @@
+Title: GPT-4o
+Date: Encyclopedia
+Source: Wikipedia
+Authors: Wikipedia
+URL: https://en.wikipedia.org/?curid=76899001
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+release, GPT-4o was free in ChatGPT, though paid subscribers had higher usage limits. GPT-4o was removed from ChatGPT in August 2025 when GPT-5 was released
+--------------------------------------------------

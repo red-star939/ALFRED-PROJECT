@@ -1,0 +1,11 @@
+Title: SitEmb-v1.5: Improved Context-Aware Dense Retrieval for Semantic
+  Association and Long Story Comprehension
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2508.01959
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

@@ -1,0 +1,10 @@
+Title: Retrieval-augmented generation in multilingual settings
+Date: 2024-07-01
+Source: OpenAlex
+Authors: Nadezhda Chirkova, David Rau, Hervé Déjean, Thibault Formal, Stéphane Clinchant
+URL: https://doi.org/10.48550/arxiv.2407.01463
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

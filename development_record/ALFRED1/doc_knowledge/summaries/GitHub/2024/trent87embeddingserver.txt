@@ -1,0 +1,10 @@
+Title: trent87/embeddingserver
+Date: 2024-09-14
+Source: GitHub
+Authors: trent87
+URL: https://github.com/trent87/embeddingserver
+Code URL: https://github.com/trent87/embeddingserver
+--------------------------------------------------
+Abstract / Description:
+openai compatible embedding api server for bge-m3
+--------------------------------------------------

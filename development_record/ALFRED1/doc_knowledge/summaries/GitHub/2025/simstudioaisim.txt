@@ -1,0 +1,10 @@
+Title: simstudioai/sim
+Date: 2025-01-05
+Source: GitHub
+Authors: simstudioai
+URL: https://github.com/simstudioai/sim
+Code URL: https://github.com/simstudioai/sim
+--------------------------------------------------
+Abstract / Description:
+Open-source platform to build and deploy AI agent workflows.
+--------------------------------------------------

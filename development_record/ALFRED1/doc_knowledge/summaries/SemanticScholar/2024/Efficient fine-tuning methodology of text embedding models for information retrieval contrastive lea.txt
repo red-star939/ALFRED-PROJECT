@@ -1,0 +1,10 @@
+Title: Efficient fine-tuning methodology of text embedding models for information retrieval: contrastive learning penalty (clp)
+Date: 2024-12-23
+Source: SemanticScholar
+Authors: Jeongsu Yu
+URL: https://www.semanticscholar.org/paper/91c1cb6235e8b4698563cfd58f22a2fab83bc079
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Text embedding models play a crucial role in natural language processing, particularly in information retrieval, and their importance is further highlighted with the recent utilization of RAG (Retrieval- Augmented Generation). This study presents an efficient fine-tuning methodology encompassing data selection, loss function, and model architecture to enhance the information retrieval performance of pre-trained text embedding models. In particular, this study proposes a novel Contrastive Learning Penalty function that overcomes the limitations of existing Contrastive Learning. The proposed methodology achieves significant performance improvements over existing methods in document retrieval tasks. This study is expected to contribute to improving the performance of information retrieval systems through fine-tuning of text embedding models. The code for this study can be found at https://github.com/CreaLabs/Enhanced-BGE-M3-with-CLP-and-MoE, and the best-performing model can be found at https://huggingface.co/CreaLabs.
+--------------------------------------------------

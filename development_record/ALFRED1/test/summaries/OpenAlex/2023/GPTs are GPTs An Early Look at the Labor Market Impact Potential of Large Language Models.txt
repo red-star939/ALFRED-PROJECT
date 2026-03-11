@@ -1,0 +1,10 @@
+Title: GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models
+Date: 2023-03-17
+Source: OpenAlex
+Authors: Tyna Eloundou, Sam Manning, Pamela Mishkin, Daniel L. Rock
+URL: https://doi.org/10.48550/arxiv.2303.10130
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

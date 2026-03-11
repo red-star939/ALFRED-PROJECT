@@ -1,0 +1,101 @@
+{
+  "Alfred Pennyworth": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "Alfred Pennyworth"
+  },
+  "Bruce Wayne": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "Bruce Wayne"
+  },
+  "Batcomputer": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "Batcomputer"
+  },
+  "Batman": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "Batman"
+  },
+  "Gotham City": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "Gotham City"
+  },
+  "Master Hong": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "Master Hong"
+  },
+  "RTX 4050": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "RTX 4050"
+  },
+  "Gemma-2-9b": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608253,
+    "_id": "Gemma-2-9b"
+  },
+  "Google": {
+    "chunk_ids": [
+      "chunk-491d30af1a5a662a797278b94ddd2222",
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 2,
+    "update_time": 1765608254,
+    "_id": "Google"
+  },
+  "BGE-M3": {
+    "chunk_ids": [
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 1,
+    "create_time": 1765608254,
+    "update_time": 1765608254,
+    "_id": "BGE-M3"
+  },
+  "LightRAG": {
+    "chunk_ids": [
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "count": 1,
+    "create_time": 1765608254,
+    "update_time": 1765608254,
+    "_id": "LightRAG"
+  }
+}

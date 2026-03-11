@@ -1,0 +1,103 @@
+import re
+import pypdf
+
+class TextPreprocessor:
+    def __init__(self):
+        # 1. 기본 노이즈 (기존과 동일)
+        self.basic_noise_patterns = [
+            r'arXiv:\d+\.\d+v\d+\s+\[.*?\]\s+\d+\s+\w+\s+\d{4}', 
+            r'Page \d+ of \d+',
+            r'\(cid:\d+\)',
+            r'http[s]?://\S+',
+            r'\S+@\S+' # 이메일
+        ]
+        
+        # 2. [NEW] 문맥을 끊는 "문장형" 노이즈 제거 (저자 정보, 투고 상태 등)
+        self.phrase_blocklist = [
+            r'.*contributed equally to this work.*', # 저자 기여 명시 제거
+            r'.*Corresponding author.*',
+            r'Preprint\. Under review\.', # 투고 상태
+            r'Under review\.',
+            r'Submitted to.*',
+            r'© \d{4}.*', # 저작권 문구
+            r'All rights reserved.*'
+        ]
+
+    def remove_captions(self, text: str) -> str:
+        # Figure/Table 캡션 제거 (기존과 동일)
+        caption_pattern = r'(?:Figure|Fig\.|Table)\s*\d+\s*[.:].*?(?:\.|\n)'
+        return re.sub(caption_pattern, '', text, flags=re.IGNORECASE)
+
+    def clean_text(self, text: str) -> str:
+        if not text: return ""
+
+        # Step 1: 기본 패턴 제거
+        for pattern in self.basic_noise_patterns:
+            text = re.sub(pattern, '', text, flags=re.IGNORECASE)
+
+        # Step 2: 캡션 제거
+        text = self.remove_captions(text)
+
+        # Step 3: [NEW] 특정 문구가 포함된 잡음 제거
+        for phrase in self.phrase_blocklist:
+            # 해당 문구가 포함된 구간을 공백으로 치환
+            text = re.sub(phrase, '', text, flags=re.IGNORECASE)
+
+        # Step 4: 인용구 [1], [1-3] 제거
+        text = re.sub(r'\[\d+(?:-\d+)?(?:,\s*\d+)*\]', '', text)
+
+        # Step 5: [NEW] 단어 앞에 붙은 각주 번호 제거 (예: 1Jingyuan -> Jingyuan)
+        # 문장 시작이 아닌데 대문자 앞에 숫자가 붙은 경우 (PDF 병합 오류)
+        text = re.sub(r'(?<=[a-z])\d+(?=[A-Z])', ' ', text) # 소문자_숫자_대문자 패턴
+        text = re.sub(r'\s\d+(?=[A-Z])', ' ', text) # 공백_숫자_대문자 패턴
+
+        # Step 6: 포맷팅 정리 (줄바꿈 연결, 다중 공백 제거)
+        text = text.replace('\n', ' ')
+        text = re.sub(r'(\w+)-\s+(\w+)', r'\1\2', text) # 하이픈 연결
+        text = re.sub(r'\s+', ' ', text) # 공백 정리
+
+        return text.strip()
+
+    def extract_abstract(self, full_text: str) -> str:
+        # (기존 로직과 동일)
+        match = re.search(r'abstract', full_text, re.IGNORECASE)
+        if not match: return self.clean_text(full_text[:1000])
+
+        start_idx = match.end()
+        end_match = re.search(r'(?:1\.|I\.)?\s*introduction', full_text[start_idx:], re.IGNORECASE)
+        
+        if end_match:
+            end_idx = start_idx + end_match.start()
+            abstract_section = full_text[start_idx:end_idx]
+        else:
+            abstract_section = full_text[start_idx:start_idx+2000]
+
+        return self.clean_text(abstract_section)
+
+# --- 테스트 실행부 ---
+if __name__ == "__main__":
+    import os
+    target_dir = "batcomputer_knowledge"
+    
+    # 텍스트가 문제였던 바로 그 파일을 지정해서 테스트
+    problem_file = "AR-RAG Autoregressive Retrieval Augmentation for Image Generation.pdf" 
+    
+    if os.path.exists(os.path.join(target_dir, problem_file)):
+        print(f"[*] 테스트 파일: {problem_file}")
+        
+        reader = pypdf.PdfReader(os.path.join(target_dir, problem_file))
+        raw_text = ""
+        # 1페이지만 읽어서 테스트 (보통 저자 정보는 1페이지 하단에 있으므로)
+        for i in range(min(1, len(reader.pages))):
+            raw_text += reader.pages[i].extract_text()
+            
+        processor = TextPreprocessor()
+        clean_abstract = processor.extract_abstract(raw_text)
+        
+        print("-" * 50)
+        print("[정제된 결과 v2.1]")
+        print("-" * 50)
+        print(clean_abstract)
+        print("-" * 50)
+    else:
+        print(f"파일을 찾을 수 없습니다: {problem_file}")

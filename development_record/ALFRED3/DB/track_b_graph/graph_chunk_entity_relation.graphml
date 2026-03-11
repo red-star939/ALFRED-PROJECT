@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="truncate" attr.type="string"/>
+<key id="d12" for="edge" attr.name="created_at" attr.type="long"/>
+<key id="d11" for="edge" attr.name="file_path" attr.type="string"/>
+<key id="d10" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d9" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d8" for="edge" attr.name="description" attr.type="string"/>
+<key id="d7" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d6" for="node" attr.name="truncate" attr.type="string"/>
+<key id="d5" for="node" attr.name="created_at" attr.type="long"/>
+<key id="d4" for="node" attr.name="file_path" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d2" for="node" attr.name="description" attr.type="string"/>
+<key id="d1" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Alfred Pennyworth">
+  <data key="d0">Alfred Pennyworth</data>
+  <data key="d1">person</data>
+  <data key="d2">Alfred Pennyworth is Bruce Wayne's loyal butler.&lt;SEP&gt;Alfred Pennyworth is Bruce Wayne's loyal butler.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="Bruce Wayne">
+  <data key="d0">Bruce Wayne</data>
+  <data key="d1">person</data>
+  <data key="d2">Bruce Wayne is the employer of Alfred Pennyworth.&lt;SEP&gt;Bruce Wayne is the employer of Alfred Pennyworth.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="Batcomputer">
+  <data key="d0">Batcomputer</data>
+  <data key="d1">artifact</data>
+  <data key="d2">The Batcomputer is a computer managed by Alfred Pennyworth.&lt;SEP&gt;The Batcomputer is a computer managed by Alfred Pennyworth and used for intelligence gathering.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="Batman">
+  <data key="d0">Batman</data>
+  <data key="d1">person</data>
+  <data key="d2">Batman is a superhero who receives intelligence from Alfred Pennyworth.&lt;SEP&gt;Batman is a superhero who receives intelligence from Alfred Pennyworth.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="Gotham City">
+  <data key="d0">Gotham City</data>
+  <data key="d1">location</data>
+  <data key="d2">Gotham City is the location where Alfred Pennyworth works.&lt;SEP&gt;Gotham City is the location where Batman operates.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="Master Hong">
+  <data key="d0">Master Hong</data>
+  <data key="d1">person</data>
+  <data key="d2">Master Hong is developing Alfred Pennyworth using an RTX 4050 laptop.&lt;SEP&gt;Master Hong is developing Alfred Pennyworth using an RTX 4050 laptop.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="RTX 4050">
+  <data key="d0">RTX 4050</data>
+  <data key="d1">artifact</data>
+  <data key="d2">RTX 4050 is a laptop used by Master Hong to develop Alfred Pennyworth.&lt;SEP&gt;RTX 4050 is a laptop model used by Master Hong to develop Alfred Pennyworth.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="Gemma-2-9b">
+  <data key="d0">Gemma-2-9b</data>
+  <data key="d1">content</data>
+  <data key="d2">Gemma-2-9b is a high-performance language model.&lt;SEP&gt;Gemma-2-9b is a high-performance language model developed by Google.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608253</data>
+  <data key="d6"></data>
+</node>
+<node id="Google">
+  <data key="d0">Google</data>
+  <data key="d1">organization</data>
+  <data key="d2">Google developed Gemma-2-9b.&lt;SEP&gt;Google is the developer of the Gemma-2-9b language model.</data>
+  <data key="d3">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608254</data>
+  <data key="d6"></data>
+</node>
+<node id="BGE-M3">
+  <data key="d0">BGE-M3</data>
+  <data key="d1">concept</data>
+  <data key="d2">BGE-M3 is a model used by the Batcomputer for embeddings.</data>
+  <data key="d3">chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608254</data>
+  <data key="d6"></data>
+</node>
+<node id="LightRAG">
+  <data key="d0">LightRAG</data>
+  <data key="d1">concept</data>
+  <data key="d2">LightRAG is a model used by the Batcomputer for graph analysis.</data>
+  <data key="d3">chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1765608254</data>
+  <data key="d6"></data>
+</node>
+<edge source="Alfred Pennyworth" target="Bruce Wayne">
+  <data key="d7">2.0</data>
+  <data key="d8">Alfred Pennyworth works for Bruce Wayne.&lt;SEP&gt;Alfred Pennyworth is the butler to Bruce Wayne.</data>
+  <data key="d9">butler,employer-employee,employment</data>
+  <data key="d10">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608255</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Alfred Pennyworth" target="Batcomputer">
+  <data key="d7">2.0</data>
+  <data key="d8">Alfred Pennyworth manages the Batcomputer.&lt;SEP&gt;Alfred Pennyworth manages the Batcomputer and gathers intelligence.</data>
+  <data key="d9">intelligence,management,technology</data>
+  <data key="d10">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608256</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Alfred Pennyworth" target="Batman">
+  <data key="d7">2.0</data>
+  <data key="d8">Alfred Pennyworth gathers intelligence for Batman.&lt;SEP&gt;Alfred Pennyworth provides information to Batman.</data>
+  <data key="d9">information gathering,information provider,superhero support,support</data>
+  <data key="d10">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608256</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Alfred Pennyworth" target="Gotham City">
+  <data key="d7">1.0</data>
+  <data key="d8">Alfred Pennyworth resides in Gotham City.</data>
+  <data key="d9">location,residence</data>
+  <data key="d10">chunk-491d30af1a5a662a797278b94ddd2222</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765607161</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Alfred Pennyworth" target="Master Hong">
+  <data key="d7">2.0</data>
+  <data key="d8">Master Hong is developing Alfred Pennyworth using a laptop.&lt;SEP&gt;Master Hong is developing Alfred Pennyworth using an RTX 4050 laptop.</data>
+  <data key="d9">development,technology</data>
+  <data key="d10">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608257</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batcomputer" target="BGE-M3">
+  <data key="d7">1.0</data>
+  <data key="d8">The Batcomputer uses BGE-M3 for embeddings.</data>
+  <data key="d9">component,technology</data>
+  <data key="d10">chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608255</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batcomputer" target="LightRAG">
+  <data key="d7">1.0</data>
+  <data key="d8">The Batcomputer uses LightRAG for graph analysis.</data>
+  <data key="d9">component,technology</data>
+  <data key="d10">chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608256</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batman" target="Gotham City">
+  <data key="d7">1.0</data>
+  <data key="d8">Batman operates in Gotham City.</data>
+  <data key="d9">location,operation</data>
+  <data key="d10">chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608255</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Master Hong" target="RTX 4050">
+  <data key="d7">2.0</data>
+  <data key="d8">Master Hong uses an RTX 4050 laptop to develop Alfred Pennyworth.&lt;SEP&gt;Master Hong uses an RTX 4050 laptop to develop Alfred Pennyworth.</data>
+  <data key="d9">development,development tool,technology,tool</data>
+  <data key="d10">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608255</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Gemma-2-9b" target="Google">
+  <data key="d7">2.0</data>
+  <data key="d8">Google developed Gemma-2-9b.&lt;SEP&gt;Google developed the Gemma-2-9b language model.</data>
+  <data key="d9">creator,development</data>
+  <data key="d10">chunk-491d30af1a5a662a797278b94ddd2222&lt;SEP&gt;chunk-681f18608b50e4420b1ff6a0fb22deaf</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1765608255</data>
+  <data key="d13"></data>
+</edge>
+</graph></graphml>

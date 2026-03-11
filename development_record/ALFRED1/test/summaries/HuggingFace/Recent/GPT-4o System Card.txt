@@ -1,0 +1,10 @@
+Title: GPT-4o System Card
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2410.21276
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

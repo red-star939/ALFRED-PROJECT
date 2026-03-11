@@ -1,0 +1,10 @@
+Title: BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation.
+Date: 2024
+Source: DBLP
+Authors: Jianlv Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian, Zheng Liu 0011
+URL: https://dblp.org/rec/journals/corr/abs-2402-03216
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: CoRR
+--------------------------------------------------

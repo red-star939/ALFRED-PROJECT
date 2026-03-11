@@ -1,0 +1,38 @@
+{
+  "doc-491d30af1a5a662a797278b94ddd2222": {
+    "entity_names": [
+      "Bruce Wayne",
+      "Alfred Pennyworth",
+      "Gotham City",
+      "Master Hong",
+      "Batcomputer",
+      "Google",
+      "Gemma-2-9b",
+      "Batman",
+      "RTX 4050"
+    ],
+    "count": 9,
+    "create_time": 1765607161,
+    "update_time": 1765607161,
+    "_id": "doc-491d30af1a5a662a797278b94ddd2222"
+  },
+  "doc-681f18608b50e4420b1ff6a0fb22deaf": {
+    "entity_names": [
+      "Batman",
+      "Bruce Wayne",
+      "RTX 4050",
+      "Batcomputer",
+      "Gemma-2-9b",
+      "Gotham City",
+      "Alfred Pennyworth",
+      "BGE-M3",
+      "Master Hong",
+      "LightRAG",
+      "Google"
+    ],
+    "count": 11,
+    "create_time": 1765608257,
+    "update_time": 1765608257,
+    "_id": "doc-681f18608b50e4420b1ff6a0fb22deaf"
+  }
+}

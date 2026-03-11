@@ -1,0 +1,10 @@
+Title: Generative pre-trained transformer
+Date: Encyclopedia
+Source: Wikipedia
+Authors: Wikipedia
+URL: https://en.wikipedia.org/?curid=72970020
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+generative pre-trained transformer (GPT) is a type of large language model (LLM) that is widely used in generative AI chatbots. GPTs are based on a deep learning
+--------------------------------------------------

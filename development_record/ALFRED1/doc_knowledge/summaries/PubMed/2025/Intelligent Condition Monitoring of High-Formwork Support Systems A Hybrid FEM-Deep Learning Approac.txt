@@ -1,0 +1,10 @@
+Title: Intelligent Condition Monitoring of High-Formwork Support Systems: A Hybrid FEM-Deep Learning Approach with Large Language Model Integration.
+Date: 2025 Oct-Dec
+Source: PubMed
+Authors: Zhao L, Mbachu J, Liu L, Zhang R
+URL: https://pubmed.ncbi.nlm.nih.gov/41334721/
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Refer to link.
+--------------------------------------------------

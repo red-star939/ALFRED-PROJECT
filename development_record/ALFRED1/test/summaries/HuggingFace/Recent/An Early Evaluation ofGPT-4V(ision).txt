@@ -1,0 +1,10 @@
+Title: An Early Evaluation ofGPT-4V(ision)
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2310.16534
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

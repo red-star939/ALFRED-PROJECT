@@ -1,0 +1,8 @@
+Repository: Cinnamon_kotaemon_Star24752
+Created Date: 2024-03-25
+Owner: Cinnamon
+Raw README URL: https://raw.githubusercontent.com/Cinnamon/kotaemon/main/README.md
+Web URL: https://github.com/Cinnamon/kotaemon
+--------------------------------------------------
+Description:
+An open-source RAG-based tool for chatting with your documents.

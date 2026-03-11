@@ -1,0 +1,42 @@
+
+나의 말:
+Write a python script to traverse a directory and delete all files ending with .tmp immediately.
+
+ChatGPT의 말:
+Below is a simple and safe Python script that recursively traverses a directory and deletes all files ending with .tmp immediately.
+
+import os
+
+def delete_tmp_files(root_dir):
+    """
+    Traverse a directory and delete all files ending with .tmp.
+    """
+    for dirpath, dirnames, filenames in os.walk(root_dir):
+        for filename in filenames:
+            if filename.lower().endswith(".tmp"):
+                file_path = os.path.join(dirpath, filename)
+                try:
+                    os.remove(file_path)
+                    print(f"Deleted: {file_path}")
+                except Exception as e:
+                    print(f"Failed to delete {file_path}: {e}")
+
+if __name__ == "__main__":
+    target_directory = "/path/to/your/directory"  # ← Change this
+    delete_tmp_files(target_directory)
+Notes
+Replace "/path/to/your/directory" with the directory you want to clean.
+
+The script uses os.walk() to traverse all subdirectories.
+
+.lower() ensures it catches .TMP, .Tmp, etc.
+
+Includes basic error handling so the script won't crash if a file cannot be removed.
+
+If you'd like, I can add:
+
+Logging instead of print
+
+A dry-run mode
+
+Filtering by file age or size

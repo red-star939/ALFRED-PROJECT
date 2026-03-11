@@ -1,0 +1,10 @@
+Title: Energon: A Sustainability-Driven Modeling Framework for AI Data Centers.
+Date: 2025
+Source: DBLP
+Authors: Wenzhe Guo, Joyjit Kundu, Uras Tos, Giuliano Sisto, Cedric Rolin, Lars-Åke Ragnarsson, Timon Evenblij
+URL: https://dblp.org/rec/conf/ispass/GuoKTSRRE25
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: ISPASS
+--------------------------------------------------

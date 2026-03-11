@@ -1,0 +1,8 @@
+Repository: Shubhamsaboo_awesome-llm-apps_Star82576
+Created Date: 2024-04-29
+Owner: Shubhamsaboo
+Raw README URL: https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/README.md
+Web URL: https://github.com/Shubhamsaboo/awesome-llm-apps
+--------------------------------------------------
+Description:
+Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.

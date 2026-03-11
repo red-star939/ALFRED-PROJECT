@@ -1,0 +1,10 @@
+Title: Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG
+Date: 2025-01-15
+Source: OpenAlex
+Authors: Aditi Singh, Abul Ehtesham, Saket Kumar, Tala Talaei Khoei
+URL: https://doi.org/10.48550/arxiv.2501.09136
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

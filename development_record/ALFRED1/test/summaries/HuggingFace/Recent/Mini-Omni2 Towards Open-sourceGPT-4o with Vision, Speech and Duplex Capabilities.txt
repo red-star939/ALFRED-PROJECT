@@ -1,0 +1,11 @@
+Title: Mini-Omni2: Towards Open-sourceGPT-4o with Vision, Speech and Duplex
+  Capabilities
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2410.11190
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

@@ -1,0 +1,10 @@
+Title: A Gain-Enhanced Multiband Frequency and Pattern Reconfigurable Antenna for Wi-Fi 6E and 5G New Radio Wireless Standards.
+Date: 2025
+Source: DBLP
+Authors: M. Ganesh, N. S. Raghava 0001, Thennarasan Sabapathy, Yashna Sharma
+URL: https://dblp.org/rec/journals/ijcomsys/GaneshRSS25
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: Int. J. Commun. Syst.
+--------------------------------------------------

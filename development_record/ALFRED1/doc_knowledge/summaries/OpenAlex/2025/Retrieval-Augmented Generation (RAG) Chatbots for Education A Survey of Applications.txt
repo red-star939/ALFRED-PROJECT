@@ -1,0 +1,10 @@
+Title: Retrieval-Augmented Generation (RAG) Chatbots for Education: A Survey of Applications
+Date: 2025-04-11
+Source: OpenAlex
+Authors: Jakub Swacha, Michał Gracel
+URL: https://doi.org/10.3390/app15084234
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

@@ -1,0 +1,10 @@
+Title: RefGPT: Dialogue Generation of GPT, by GPT, and for GPT.
+Date: 2023
+Source: DBLP
+Authors: Dongjie Yang, Ruifeng Yuan, Yuantao Fan, Yifei Yang, Zili Wang, Shusen Wang, Hai Zhao 0001
+URL: https://dblp.org/rec/conf/emnlp/YangYFYWWZ23
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: EMNLP
+--------------------------------------------------

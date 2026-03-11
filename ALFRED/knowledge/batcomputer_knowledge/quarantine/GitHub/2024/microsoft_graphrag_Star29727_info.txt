@@ -1,0 +1,8 @@
+Repository: microsoft_graphrag_Star29727
+Created Date: 2024-03-27
+Owner: microsoft
+Raw README URL: https://raw.githubusercontent.com/microsoft/graphrag/main/README.md
+Web URL: https://github.com/microsoft/graphrag
+--------------------------------------------------
+Description:
+A modular graph-based Retrieval-Augmented Generation (RAG) system

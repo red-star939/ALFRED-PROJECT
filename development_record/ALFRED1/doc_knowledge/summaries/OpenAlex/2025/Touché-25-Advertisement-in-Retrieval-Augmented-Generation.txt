@@ -1,0 +1,10 @@
+Title: Touché-25-Advertisement-in-Retrieval-Augmented-Generation
+Date: 2025-05-06
+Source: OpenAlex
+Authors: Payal Bajaj, Daniel Campos, Nick Craswell, Li Deng, Jianfeng Gao
+URL: https://doi.org/10.5281/zenodo.13912629
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

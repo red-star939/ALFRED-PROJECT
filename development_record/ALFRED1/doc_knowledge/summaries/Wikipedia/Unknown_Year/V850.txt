@@ -1,0 +1,10 @@
+Title: V850
+Date: Encyclopedia
+Source: Wikipedia
+Authors: Wikipedia
+URL: https://en.wikipedia.org/?curid=2875694
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+consumption of the V850ES/Jx3-L implementation is about 70% of ARM Cortex-M3. The V810 was one of the most low-power 32-bit microcontroller products of
+--------------------------------------------------

@@ -1,0 +1,10 @@
+Title: ChatGPT
+Date: Encyclopedia
+Source: Wikipedia
+Authors: Wikipedia
+URL: https://en.wikipedia.org/?curid=72417803
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+ChatGPT is a generative artificial intelligence chatbot developed by OpenAI and released in November 2022. It currently uses GPT-5.1, a generative pre-trained
+--------------------------------------------------

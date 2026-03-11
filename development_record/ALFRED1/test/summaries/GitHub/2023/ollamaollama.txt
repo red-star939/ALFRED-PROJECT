@@ -1,0 +1,10 @@
+Title: ollama/ollama
+Date: 2023-06-26
+Source: GitHub
+Authors: ollama
+URL: https://github.com/ollama/ollama
+Code URL: https://github.com/ollama/ollama
+--------------------------------------------------
+Abstract / Description:
+Get up and running with OpenAI gpt-oss, DeepSeek-R1, Gemma 3 and other models.
+--------------------------------------------------

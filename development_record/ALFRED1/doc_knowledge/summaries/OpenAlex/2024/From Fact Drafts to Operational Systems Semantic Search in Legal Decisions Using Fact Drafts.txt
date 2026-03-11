@@ -1,0 +1,10 @@
+Title: From Fact Drafts to Operational Systems: Semantic Search in Legal Decisions Using Fact Drafts
+Date: 2024-12-10
+Source: OpenAlex
+Authors: Gergely Márk Csányi, Dorina Lakatos, István Üveges, Andrea Megyeri, János Pál Vadász
+URL: https://doi.org/10.3390/bdcc8120185
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

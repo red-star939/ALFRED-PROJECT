@@ -1,0 +1,17 @@
+ALFRED/
+├── DB/
+├── main.py                # 실행 파일 (ALFRED_PRO.py)
+├── model/                 # GGUF 모델 파일
+│   └── gemma-2-9b.gguf
+├── memory/                # [신규] 기억 저장소
+│   ├── logs/              # 날짜별 대화 기록 (JSON)
+│   └── vector_db/         # 장기 기억 (ChromaDB)
+├── knowledge/             # [신규] 읽어야 할 문서 (PDF, TXT)
+├── modules/               # [신규] 기능별 파이썬 코드
+│   ├── memory_manager.py  # 저장/로드 담당
+│   ├── tools.py           # 웹검색, 코드실행 담당
+│   └── document_loader.py # 문서 읽기 담당
+├── PROMPT/                # 프롬프트 텍스트
+│   ├── instruction.txt
+│   └── reasoning.txt
+└── user_config.yaml       # [신규] 사용자 설정

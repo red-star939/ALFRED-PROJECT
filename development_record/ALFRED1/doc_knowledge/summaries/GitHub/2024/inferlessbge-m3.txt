@@ -1,0 +1,10 @@
+Title: inferless/bge-m3
+Date: 2024-03-28
+Source: GitHub
+Authors: inferless
+URL: https://github.com/inferless/bge-m3
+Code URL: https://github.com/inferless/bge-m3
+--------------------------------------------------
+Abstract / Description:
+A multi-lingual, versatile text embedding model supporting dense, sparse, and multi-vector retrieval. <metadata> gpu:T4 | collections: ["Information Retrieval"] </metadata>
+--------------------------------------------------

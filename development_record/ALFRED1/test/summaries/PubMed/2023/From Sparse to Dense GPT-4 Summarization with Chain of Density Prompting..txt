@@ -1,0 +1,10 @@
+Title: From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting.
+Date: 2023 Dec
+Source: PubMed
+Authors: Adams G, Fabbri AR, Ladhak F, Lehman E, Elhadad N
+URL: https://pubmed.ncbi.nlm.nih.gov/39315281/
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Refer to link.
+--------------------------------------------------

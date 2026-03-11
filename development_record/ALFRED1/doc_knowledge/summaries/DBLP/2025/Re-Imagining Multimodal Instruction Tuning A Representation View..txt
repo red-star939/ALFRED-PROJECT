@@ -1,0 +1,10 @@
+Title: Re-Imagining Multimodal Instruction Tuning: A Representation View.
+Date: 2025
+Source: DBLP
+Authors: Yiyang Liu 0003, James Chenhao Liang, Ruixiang Tang, Yugyung Lee, Majid Rabbani, Sohail A. Dianat, Raghuveer Rao, Lifu Huang, Dongfang Liu, Qifan Wang 0001, Cheng Han 0001
+URL: https://dblp.org/rec/conf/iclr/0003LTLRDRHLW025
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: ICLR
+--------------------------------------------------

@@ -1,0 +1,82 @@
+{
+  "doc-491d30af1a5a662a797278b94ddd2222": {
+    "relation_pairs": [
+      [
+        "Alfred Pennyworth",
+        "Master Hong"
+      ],
+      [
+        "Alfred Pennyworth",
+        "Batcomputer"
+      ],
+      [
+        "Alfred Pennyworth",
+        "Bruce Wayne"
+      ],
+      [
+        "Master Hong",
+        "RTX 4050"
+      ],
+      [
+        "Gemma-2-9b",
+        "Google"
+      ],
+      [
+        "Alfred Pennyworth",
+        "Gotham City"
+      ],
+      [
+        "Alfred Pennyworth",
+        "Batman"
+      ]
+    ],
+    "count": 7,
+    "create_time": 1765607161,
+    "update_time": 1765607161,
+    "_id": "doc-491d30af1a5a662a797278b94ddd2222"
+  },
+  "doc-681f18608b50e4420b1ff6a0fb22deaf": {
+    "relation_pairs": [
+      [
+        "Alfred Pennyworth",
+        "Batman"
+      ],
+      [
+        "Alfred Pennyworth",
+        "Bruce Wayne"
+      ],
+      [
+        "Batcomputer",
+        "LightRAG"
+      ],
+      [
+        "Batman",
+        "Gotham City"
+      ],
+      [
+        "BGE-M3",
+        "Batcomputer"
+      ],
+      [
+        "Alfred Pennyworth",
+        "Batcomputer"
+      ],
+      [
+        "Master Hong",
+        "RTX 4050"
+      ],
+      [
+        "Gemma-2-9b",
+        "Google"
+      ],
+      [
+        "Alfred Pennyworth",
+        "Master Hong"
+      ]
+    ],
+    "count": 9,
+    "create_time": 1765608257,
+    "update_time": 1765608257,
+    "_id": "doc-681f18608b50e4420b1ff6a0fb22deaf"
+  }
+}

@@ -1,0 +1,50 @@
+I just tested a whole bunch of models that can be run locally for translation tasks. I tested some of their larger variants too, but in general I think these observations apply to their smaller versions as well:
+
+This is what I found for free models specifically targeted at translation:
+
+NLLB-200-distilled-1.3B (proprietary license may be a problem)
+
+OPUS-MT (Apache 2.0 license)
+
+MADLAD-400 (Apache 2.0 license)
+
+Despite the above tools being targeted specifically at translation, I found their performance to be mediocre. Surprisingly I had much better results with these general text-generation instruction-oriented models:
+
+deepseek-r1:14b (MIT license)
+
+huihui_ai/qwen2.5-1m-abliterated:14b (Apache 2.0 license)
+
+Mistral-Small-24B-Instruct-2501-GGUF:Q8_0 (Apache 2.0 license)
+
+gemma2 (weird license but allows most use cases)
+
+The above models produced much more natural and understandable results, even with difficult idioms and style formalities of the source language. Even compared to something like DeepL the above models produced noticeably better translations.
+
+If you just need to translate some standard terms, like a form or a certificate or something, then the specifically translation-oriented tools might be more consistent and possibly more accurate. But for actual paragraphs of formal or informal text the general purpose models were incredibly good.
+
+===========================
+
+번역 작업용으로 로컬에서 실행할 수 있는 모델들을 잔뜩 테스트해 봤어. 좀 더 큰 버전들도 테스트해 봤는데, 일반적으로 이런 관찰 결과는 작은 버전에도 적용될 거라고 생각해:
+
+번역에 특화된 무료 모델에 대해 알아낸 점은 이래:
+
+NLLB-200-distilled-1.3B (독점 라이선스가 문제될 수 있음)
+
+OPUS-MT (Apache 2.0 라이선스)
+
+MADLAD-400 (Apache 2.0 라이선스)
+
+위 도구들이 번역에 특화되었음에도 불구하고, 성능은 그저 그랬어. 놀랍게도, 이런 일반 텍스트 생성 지향 모델에서 훨씬 더 좋은 결과를 얻었어:
+
+deepseek-r1:14b (MIT 라이선스)
+
+huihui_ai/qwen2.5-1m-abliterated:14b (Apache 2.0 라이선스)
+
+Mistral-Small-24B-Instruct-2501-GGUF:Q8_0 (Apache 2.0 라이선스)
+
+gemma2 (이상한 라이선스지만 대부분의 사용 사례 허용)
+
+위 모델들은 어려운 관용구나 원어의 스타일 형식까지 포함해서 훨씬 더 자연스럽고 이해하기 쉬운 결과를 냈어. DeepL 같은 것과 비교해도 위 모델들이 눈에 띄게 더 나은 번역을 보여줬어.
+
+만약 양식이나 증명서 같은 표준 용어를 번역해야 한다면, 번역에 특화된 도구들이 더 일관적이고 정확할 수도 있어. 하지만 격식 있는 또는 격식 없는 텍스트 단락을 번역하는 데에는 범용 모델들이 엄청나게 좋았어.
+

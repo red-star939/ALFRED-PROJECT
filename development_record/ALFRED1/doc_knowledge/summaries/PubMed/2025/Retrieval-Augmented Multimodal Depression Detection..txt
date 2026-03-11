@@ -1,0 +1,10 @@
+Title: Retrieval-Augmented Multimodal Depression Detection.
+Date: 2025 Jul
+Source: PubMed
+Authors: Hou R, Teng S, Liu J, Chai S, Li Y, Lin L, Chen YW
+URL: https://pubmed.ncbi.nlm.nih.gov/41337129/
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Refer to link.
+--------------------------------------------------

@@ -1,0 +1,11 @@
+Title: Efficient fine-tuning methodology of textembeddingmodels for
+  information retrieval: contrastive learning penalty (clp)
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2412.17364
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

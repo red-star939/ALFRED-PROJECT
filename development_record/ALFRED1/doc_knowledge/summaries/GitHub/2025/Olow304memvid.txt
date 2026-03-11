@@ -1,0 +1,10 @@
+Title: Olow304/memvid
+Date: 2025-05-27
+Source: GitHub
+Authors: Olow304
+URL: https://github.com/Olow304/memvid
+Code URL: https://github.com/Olow304/memvid
+--------------------------------------------------
+Abstract / Description:
+Video-based AI memory library. Store millions of text chunks in MP4 files with lightning-fast semantic search. No database needed.
+--------------------------------------------------

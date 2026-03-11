@@ -1,0 +1,10 @@
+Title: GPT-5
+Date: Encyclopedia
+Source: Wikipedia
+Authors: Wikipedia
+URL: https://en.wikipedia.org/?curid=76831925
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+GPT-5 is a multimodal large language model developed by OpenAI and the fifth in its series of generative pre-trained transformer (GPT) foundation models
+--------------------------------------------------

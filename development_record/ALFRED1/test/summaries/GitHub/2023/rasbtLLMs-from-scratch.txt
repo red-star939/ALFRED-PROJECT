@@ -1,0 +1,10 @@
+Title: rasbt/LLMs-from-scratch
+Date: 2023-07-23
+Source: GitHub
+Authors: rasbt
+URL: https://github.com/rasbt/LLMs-from-scratch
+Code URL: https://github.com/rasbt/LLMs-from-scratch
+--------------------------------------------------
+Abstract / Description:
+Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
+--------------------------------------------------

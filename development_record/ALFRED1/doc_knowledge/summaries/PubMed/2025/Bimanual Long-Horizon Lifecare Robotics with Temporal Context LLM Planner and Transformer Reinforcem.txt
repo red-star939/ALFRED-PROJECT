@@ -1,0 +1,10 @@
+Title: Bimanual Long-Horizon Lifecare Robotics with Temporal Context LLM Planner and Transformer Reinforcement Learning.
+Date: 2025 Jul
+Source: PubMed
+Authors: Oh JH, Espinoza I, Jung D, Choi YH, Pahk KJ, Lee WH, Kim W, Kim TS
+URL: https://pubmed.ncbi.nlm.nih.gov/41336016/
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Refer to link.
+--------------------------------------------------

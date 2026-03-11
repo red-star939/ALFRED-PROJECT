@@ -1,0 +1,10 @@
+Title: GPT Paternity Test: GPT Generated Text Detection with GPT Genetic Inheritance.
+Date: 2023
+Source: DBLP
+Authors: Xiao Yu, Yuang Qi, Kejiang Chen, Guoqiang Chen, Xi Yang, Pengyuan Zhu, Weiming Zhang 0001, Nenghai Yu
+URL: https://dblp.org/rec/journals/corr/abs-2305-12519
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: CoRR
+--------------------------------------------------

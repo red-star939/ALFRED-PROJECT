@@ -1,0 +1,10 @@
+Title: An Enhanced Retrieval Scheme for a Large Language Model with a Joint Strategy of Probabilistic Relevance and Semantic Association in the Vertical Domain
+Date: 2024-12-11
+Source: OpenAlex
+Authors: Qi Chen, Weifeng Zhou, Jian Cheng, Ji Xin Yang
+URL: https://doi.org/10.3390/app142411529
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

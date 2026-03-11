@@ -1,0 +1,10 @@
+Title: microsoft/generative-ai-for-beginners
+Date: 2023-06-19
+Source: GitHub
+Authors: microsoft
+URL: https://github.com/microsoft/generative-ai-for-beginners
+Code URL: https://github.com/microsoft/generative-ai-for-beginners
+--------------------------------------------------
+Abstract / Description:
+21 Lessons, Get Started Building with Generative AI 
+--------------------------------------------------

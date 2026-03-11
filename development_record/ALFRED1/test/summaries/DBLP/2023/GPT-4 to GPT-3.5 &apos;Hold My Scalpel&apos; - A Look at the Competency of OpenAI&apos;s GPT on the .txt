@@ -1,0 +1,10 @@
+Title: GPT-4 to GPT-3.5: &apos;Hold My Scalpel&apos; - A Look at the Competency of OpenAI&apos;s GPT on the Plastic Surgery In-Service Training Exam.
+Date: 2023
+Source: DBLP
+Authors: Jonathan D. Freedman, Ian A. Nappier
+URL: https://dblp.org/rec/journals/corr/abs-2304-01503
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: CoRR
+--------------------------------------------------

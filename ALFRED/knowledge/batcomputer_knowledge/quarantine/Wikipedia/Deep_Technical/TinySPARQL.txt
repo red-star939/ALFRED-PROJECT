@@ -1,0 +1,30 @@
+Title: TinySPARQL
+Sector: Deep_Technical
+Source: Wikipedia
+URL: https://en.wikipedia.org/wiki/TinySPARQL
+Retrieved: 2025-12-13
+--------------------------------------------------
+
+TinySPARQL (formerly known as Tracker) is a file indexing and search framework for Linux and other Unix-like systems. It is written in the C programming language.
+TinySPARQL has been adopted by the GNOME desktop environment and is heavily integrated into GNOME Shell and GNOME Files.
+At its core, TinySPARQL is a general-purpose SPARQL-based database; although it is developed together with the file indexer component, it may be used to store or access any kind of data that follows the RDF data model (such as querying Wikidata).
+One of the developers of the Conduit application has suggested using TinySPARQL to create "a metadata-enabled GNOME", similar to using Strigi as an indexer for a metadata framework in KDE Software Compilation 4.
+
+
+== See also ==
+
+Strigi
+NEPOMUK
+Baloo (software)
+WinFS
+Desktop search
+List of desktop search engines
+locate
+
+
+== References ==
+
+
+== External links ==
+TinySPARQL repository on GNOME GitLab
+A first look at Tracker 0.6.0

@@ -1,0 +1,10 @@
+Title: BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation
+Date: 2024-02-05
+Source: OpenAlex
+Authors: J.B. Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian
+URL: https://doi.org/10.48550/arxiv.2402.03216
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

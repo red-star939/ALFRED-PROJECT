@@ -1,0 +1,10 @@
+Title: SPARC
+Date: Encyclopedia
+Source: Wikipedia
+Authors: Wikipedia
+URL: https://en.wikipedia.org/?curid=36954
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+than), BLE (less or equal), BLEU (less or equal, unsigned), BG (greater), BGE (greater or equal), BGU (greater unsigned), BPOS (positive), BNEG (negative)
+--------------------------------------------------

@@ -1,0 +1,27 @@
+# 개념 설계 코드 (Pseudo-code)
+
+class HybridRetriever:
+    def __init__(self):
+        # 1. 임베딩 모델 (bge-m3)
+        self.encoder = FlagModel('BAAI/bge-m3', use_fp16=True)
+        
+        # 2. 벡터 저장소 (ChromaDB - Disk)
+        self.vector_db = chromadb.PersistentClient(path="./memory/chroma")
+        
+        # 3. 키워드 검색기 (BM25 - RAM)
+        # ChromaDB에 저장된 텍스트를 불러와서 BM25 인덱스를 램에 구축
+        self.bm25 = BM25Okapi(corpus_tokens) 
+        
+    def search(self, query, top_k=5):
+        # A. 벡터 검색 (의미)
+        vector = self.encoder.encode(query)
+        vector_results = self.vector_db.query(vector, n_results=top_k)
+        
+        # B. 키워드 검색 (단어)
+        keyword_results = self.bm25.get_top_n(query, n=top_k)
+        
+        # C. RRF 퓨전 (순위 재조정)
+        # 두 결과의 순위를 수학적으로 합산하여 최종 리스트 도출
+        final_results = self.reciprocal_rank_fusion(vector_results, keyword_results)
+        
+        return final_results

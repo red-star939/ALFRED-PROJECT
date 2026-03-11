@@ -1,0 +1,44 @@
+{
+  "chunk-97c644d23d8ed5f015e07ebe9615041e": {
+    "tokens": 61,
+    "content": "Alfred Pennyworth is the loyal butler to Bruce Wayne.\n        He manages the Batcomputer and gathers intelligence for Batman in Gotham City.\n        Master Hong is currently developing Alfred using an RTX 4050 laptop.\n        Gemma-2-9b is a high-performance language model developed by Google.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-97c644d23d8ed5f015e07ebe9615041e",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:133674bcf98adb26be97aea566ea5447",
+      "default:extract:0aa51f51c39c0c09d0dbf55825babced"
+    ],
+    "create_time": 1765606781,
+    "update_time": 1765606784,
+    "_id": "chunk-97c644d23d8ed5f015e07ebe9615041e"
+  },
+  "chunk-491d30af1a5a662a797278b94ddd2222": {
+    "tokens": 65,
+    "content": "Alfred Pennyworth is the loyal butler to Bruce Wayne.\n        He manages the Batcomputer and gathers intelligence for Batman in Gotham City.\n        Master Hong is currently developing Alfred using an RTX 4050 laptop.\n        Gemma-2-9b is a high-performance language model developed by Google.\n        \nUpdated version.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-491d30af1a5a662a797278b94ddd2222",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:3c8fb5a73853e334f9e77c1b64972b4d",
+      "default:extract:6645f6a43fedd319c6beb3097a65e4f8"
+    ],
+    "create_time": 1765606955,
+    "update_time": 1765607159,
+    "_id": "chunk-491d30af1a5a662a797278b94ddd2222"
+  },
+  "chunk-681f18608b50e4420b1ff6a0fb22deaf": {
+    "tokens": 80,
+    "content": "Alfred Pennyworth is the loyal butler to Bruce Wayne.\n        He manages the Batcomputer and gathers intelligence for Batman in Gotham City.\n        Master Hong is currently developing Alfred using an RTX 4050 laptop.\n        Gemma-2-9b is a high-performance language model developed by Google.\n        The Batcomputer uses BGE-M3 for embeddings and LightRAG for graph analysis.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-681f18608b50e4420b1ff6a0fb22deaf",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:569636e884fc2c7c1cb23884a0c03079",
+      "default:extract:2416293d2da69dce8f308416e381e023"
+    ],
+    "create_time": 1765607765,
+    "update_time": 1765608253,
+    "_id": "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+  }
+}

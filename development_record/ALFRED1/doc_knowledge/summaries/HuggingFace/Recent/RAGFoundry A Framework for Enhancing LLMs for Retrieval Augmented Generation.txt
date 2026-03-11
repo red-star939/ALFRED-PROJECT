@@ -1,0 +1,11 @@
+Title: RAGFoundry: A Framework for Enhancing LLMs for Retrieval Augmented
+  Generation
+Date: Recent
+Source: HuggingFace
+Authors: Community
+URL: https://huggingface.co/login?next=%2Fpapers%2F2408.02545
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Scraped from HF.
+--------------------------------------------------

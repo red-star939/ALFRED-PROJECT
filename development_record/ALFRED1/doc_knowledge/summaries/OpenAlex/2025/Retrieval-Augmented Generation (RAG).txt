@@ -1,0 +1,10 @@
+Title: Retrieval-Augmented Generation (RAG)
+Date: 2025-06-01
+Source: OpenAlex
+Authors: Michael Klesel, H.F. Wittmann
+URL: https://doi.org/10.1007/s12599-025-00945-3
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

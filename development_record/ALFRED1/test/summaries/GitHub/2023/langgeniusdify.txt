@@ -1,0 +1,10 @@
+Title: langgenius/dify
+Date: 2023-04-12
+Source: GitHub
+Authors: langgenius
+URL: https://github.com/langgenius/dify
+Code URL: https://github.com/langgenius/dify
+--------------------------------------------------
+Abstract / Description:
+Production-ready platform for agentic workflow development.
+--------------------------------------------------

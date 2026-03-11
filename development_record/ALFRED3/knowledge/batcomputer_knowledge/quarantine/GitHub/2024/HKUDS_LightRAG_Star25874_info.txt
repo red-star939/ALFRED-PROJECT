@@ -1,0 +1,8 @@
+Repository: HKUDS_LightRAG_Star25874
+Created Date: 2024-10-02
+Owner: HKUDS
+Raw README URL: https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md
+Web URL: https://github.com/HKUDS/LightRAG
+--------------------------------------------------
+Description:
+[EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented Generation"

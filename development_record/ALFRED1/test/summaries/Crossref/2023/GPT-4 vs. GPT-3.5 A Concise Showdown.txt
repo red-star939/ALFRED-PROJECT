@@ -1,0 +1,10 @@
+Title: GPT-4 vs. GPT-3.5: A Concise Showdown
+Date: 2023-4-7
+Source: Crossref
+Authors: Anis Koubaa
+URL: https://doi.org/10.36227/techrxiv.22312330
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Metadata.
+--------------------------------------------------

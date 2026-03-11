@@ -1,0 +1,10 @@
+Title: Financial Analysis: Intelligent Financial Data Analysis System Based on LLM-RAG
+Date: 2025-03-20
+Source: OpenAlex
+Authors: Jingru Wang, Ding Wen, Xiaotong Zhu
+URL: https://doi.org/10.20944/preprints202503.1532.v1
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

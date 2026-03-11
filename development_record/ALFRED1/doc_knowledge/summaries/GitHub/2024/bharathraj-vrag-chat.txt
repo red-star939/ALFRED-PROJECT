@@ -1,0 +1,10 @@
+Title: bharathraj-v/rag-chat
+Date: 2024-07-17
+Source: GitHub
+Authors: bharathraj-v
+URL: https://github.com/bharathraj-v/rag-chat
+Code URL: https://github.com/bharathraj-v/rag-chat
+--------------------------------------------------
+Abstract / Description:
+Retreival-Augmented Generation with Mixtral 8x7b powered by MILVUS vector database with semantically chunked text embeddings retreived and reranked using BGE-M3.
+--------------------------------------------------

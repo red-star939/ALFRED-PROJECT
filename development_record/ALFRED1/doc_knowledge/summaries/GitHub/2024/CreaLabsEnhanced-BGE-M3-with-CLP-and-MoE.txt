@@ -1,0 +1,10 @@
+Title: CreaLabs/Enhanced-BGE-M3-with-CLP-and-MoE
+Date: 2024-11-27
+Source: GitHub
+Authors: CreaLabs
+URL: https://github.com/CreaLabs/Enhanced-BGE-M3-with-CLP-and-MoE
+Code URL: https://github.com/CreaLabs/Enhanced-BGE-M3-with-CLP-and-MoE
+--------------------------------------------------
+Abstract / Description:
+This repository provides the code for applying Contrastive Learning Penalty Loss (CLPL) and Mixture of Experts (MoE) to the BGE-M3 text embedding model for enhanced information retrieval performance.
+--------------------------------------------------

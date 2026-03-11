@@ -1,0 +1,17 @@
+/ALFRED_PROMPTS
+│
+├── 00_SYSTEM_CORE/           # [공통] 모든 모듈에 기본적으로 깔리는 자아/제약
+│   ├── identity.txt          # 자아(배트컴퓨터), 톤앤매너, 하드웨어 제약(RTX 4050)
+│   └── memory_summ.txt       # [추후구현] 대화 요약 압축 프롬프트
+│
+├── 01_GATEKEEPER/            # [제어] 입력 분류
+│   └── router.txt            # 사용자 의도 파악 및 전문가 배정 (JSON 출력)
+│
+├── 02_EXPERTS/               # [실행] 분야별 특화 프롬프트 (기존 Instruction의 분화)
+│   ├── expert_coder.txt      # 코딩/디버깅 전용 (Code Block 우선, 예외처리 강화)
+│   ├── expert_analyst.txt    # 논리/수학/분석 전용 (Deep Reasoning, CoT 강화)
+│   ├── expert_writer.txt     # 일반/창작/번역 전용 (자연스러운 문체)
+│   └── expert_shell.txt      # 터미널/OS 제어 전용 (시스템 명령)
+│
+└── 03_AUDIT/                 # [검증] 품질 관리
+    └── auditor.txt           # 코드 및 논리 결함 찾기 (Reflexion)

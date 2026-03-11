@@ -1,0 +1,53 @@
+{
+  "doc-97c644d23d8ed5f015e07ebe9615041e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-97c644d23d8ed5f015e07ebe9615041e"
+    ],
+    "content_summary": "Alfred Pennyworth is the loyal butler to Bruce Wayne.\n        He manages the Batcomputer and gathers intelligence for Batman in Gotham City.\n        Master Hong is currently developing Alfred using an RTX 4050 laptop.\n        Gemma-2-9b is a high-per...",
+    "content_length": 294,
+    "created_at": "2025-12-13T06:16:52.932419+00:00",
+    "updated_at": "2025-12-13T06:19:44.452159+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251213_151652_7713610b",
+    "metadata": {
+      "processing_start_time": 1765606781,
+      "processing_end_time": 1765606784
+    }
+  },
+  "doc-491d30af1a5a662a797278b94ddd2222": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-491d30af1a5a662a797278b94ddd2222"
+    ],
+    "content_summary": "Alfred Pennyworth is the loyal butler to Bruce Wayne.\n        He manages the Batcomputer and gathers intelligence for Batman in Gotham City.\n        Master Hong is currently developing Alfred using an RTX 4050 laptop.\n        Gemma-2-9b is a high-per...",
+    "content_length": 320,
+    "created_at": "2025-12-13T06:22:35.467857+00:00",
+    "updated_at": "2025-12-13T06:26:01.343069+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251213_152235_c30214ee",
+    "metadata": {
+      "processing_start_time": 1765606955,
+      "processing_end_time": 1765607161
+    }
+  },
+  "doc-681f18608b50e4420b1ff6a0fb22deaf": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-681f18608b50e4420b1ff6a0fb22deaf"
+    ],
+    "content_summary": "Alfred Pennyworth is the loyal butler to Bruce Wayne.\n        He manages the Batcomputer and gathers intelligence for Batman in Gotham City.\n        Master Hong is currently developing Alfred using an RTX 4050 laptop.\n        Gemma-2-9b is a high-per...",
+    "content_length": 378,
+    "created_at": "2025-12-13T06:36:05.196760+00:00",
+    "updated_at": "2025-12-13T06:44:17.192639+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251213_153605_0558e248",
+    "metadata": {
+      "processing_start_time": 1765607765,
+      "processing_end_time": 1765608257
+    }
+  }
+}

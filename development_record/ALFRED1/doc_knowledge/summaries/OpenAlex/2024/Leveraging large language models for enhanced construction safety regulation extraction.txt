@@ -1,0 +1,10 @@
+Title: Leveraging large language models for enhanced construction safety regulation extraction
+Date: 2024-12-26
+Source: OpenAlex
+Authors: Si Van-Tien Tran, Jaehun Yang, Rahat Hussain, Nasrullah Khan, Emmanuel Charles Kimito
+URL: https://doi.org/10.36680/j.itcon.2024.045
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+OpenAlex Metadata.
+--------------------------------------------------

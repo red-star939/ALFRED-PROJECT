@@ -1,0 +1,10 @@
+Title: FDCT: Frequency-Aware Decomposition and Cross-Modal Token-Alignment for Multisensor Target Classification.
+Date: 2025
+Source: DBLP
+Authors: Shoaib Meraj Sami, Md Mahedi Hasan, Nasser M. Nasrabadi, Raghuveer Rao
+URL: https://dblp.org/rec/journals/taes/SamiHNR25
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: IEEE Trans. Aerosp. Electron. Syst.
+--------------------------------------------------

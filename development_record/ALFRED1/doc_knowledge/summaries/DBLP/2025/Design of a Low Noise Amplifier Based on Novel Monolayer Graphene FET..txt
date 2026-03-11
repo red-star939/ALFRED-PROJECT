@@ -1,0 +1,10 @@
+Title: Design of a Low Noise Amplifier Based on Novel Monolayer Graphene FET.
+Date: 2025
+Source: DBLP
+Authors: Arjun Lal Kumawat, Anukul Pandey, N. S. Raghava 0001
+URL: https://dblp.org/rec/journals/et/KumawatPR25
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: J. Electron. Test.
+--------------------------------------------------

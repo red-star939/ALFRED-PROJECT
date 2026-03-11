@@ -1,0 +1,8 @@
+Repository: NirDiamant_RAG_Techniques_Star23451
+Created Date: 2024-07-13
+Owner: NirDiamant
+Raw README URL: https://raw.githubusercontent.com/NirDiamant/RAG_Techniques/main/README.md
+Web URL: https://github.com/NirDiamant/RAG_Techniques
+--------------------------------------------------
+Description:
+This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. RAG systems combine information retrieval with generative models to provide accurate and contextually rich responses.

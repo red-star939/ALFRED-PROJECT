@@ -1,0 +1,10 @@
+Title: PAC-GPT: A Novel Approach to Generating Synthetic Network Traffic With GPT-3.
+Date: 2023
+Source: DBLP
+Authors: Danial Khosh Kholgh, Panos Kostakos 0001
+URL: https://dblp.org/rec/journals/access/KholghK23
+Code URL: N/A
+--------------------------------------------------
+Abstract / Description:
+Venue: IEEE Access
+--------------------------------------------------

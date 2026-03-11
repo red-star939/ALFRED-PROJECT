@@ -1,0 +1,10 @@
+Title: humanlayer/12-factor-agents
+Date: 2025-03-30
+Source: GitHub
+Authors: humanlayer
+URL: https://github.com/humanlayer/12-factor-agents
+Code URL: https://github.com/humanlayer/12-factor-agents
+--------------------------------------------------
+Abstract / Description:
+What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?
+--------------------------------------------------
